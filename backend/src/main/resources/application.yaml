@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: Streaks
+
+server:
+  port: 8080
+
+logging:
+  level:
+    org.example.streaks: DEBUG
+    org.springframework.web: DEBUG
+
+
+
